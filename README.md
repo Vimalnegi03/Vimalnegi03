@@ -9,7 +9,7 @@
 
 - 🏢 I'm currently working as an **SDE @ Lend A Hand India (LAHI)**
 
-- 🚀 Building **Check Karo Bawe** — an AI-powered QR menu SaaS, as a side project
+- 🚀 Building **Menu Mirror** — an AI-powered QR menu SaaS, as a side project
 
 - 🌱 Deep diving into **RAG pipelines, vector search (Qdrant), and on-device ML for mobile**
 
@@ -41,7 +41,7 @@
 ## 🗂️ Featured Projects
 
 <details>
-<summary><b>🍽️ Check Karo Bawe — AI-Powered QR Menu Platform</b></summary>
+<summary><b>🍽️ Menu Mirror — AI-Powered QR Menu Platform</b></summary>
 <br/>
 
 <img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,nodejs,express,mysql&theme=dark" />
@@ -54,7 +54,7 @@ A multi-tenant SaaS that turns a physical restaurant menu into a live, scannable
 - 🔐 JWT-based auth, role-based access, duplicate-dish protection
 
 <p>
-  <a href="https://check-karo-bawe-7.onrender.com" target="_blank">
+  <a href="https://menumirror.in/" target="_blank">
     <img src="https://img.shields.io/badge/🚀_Live_Demo-38BDF8?style=for-the-badge&logoColor=white" />
   </a>
 </p>
