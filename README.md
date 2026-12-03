@@ -132,12 +132,11 @@ An AI-powered teaching companion for the Kaushal Bodh vocational education curri
 - 🧩 **Consistent problem solver** — sharpening DSA fundamentals on [LeetCode](https://leetcode.com/u/vimalnegi03/)
 
 <h3>My favorite tools and technologies ⚙️</h3>
-
 <div align="center">
 <table>
   <tr>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" width="48" height="48" alt="react" />
+        <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="react" />
       <br>React
     </td>
     <td align="center" width="96">
@@ -149,15 +148,15 @@ An AI-powered teaching companion for the Kaushal Bodh vocational education curri
       <br>Angular
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="javascript" />
       <br>Javascript
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/ts-icon.svg" width="48" height="48" alt="TS" />
+        <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="typescript" />
       <br>Typescript
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="c/c++" />
       <br>C/C++
     </td>
     <td align="center" width="96">
@@ -167,7 +166,7 @@ An AI-powered teaching companion for the Kaushal Bodh vocational education curri
   </tr>
   <tr>
     <td align="center" width="96">
-        <img src="https://nodejs.org/static/logos/jsIconGreen.svg" width="65" height="65" alt="NodeJS" />
+        <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="NodeJS" />
       <br>NodeJS
     </td>
     <td align="center" width="96">
@@ -183,15 +182,15 @@ An AI-powered teaching companion for the Kaushal Bodh vocational education curri
       <br>.NET
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="65" height="65" alt="Rest API" />
+        <img src="https://img.icons8.com/fluency/96/api-settings.png" width="48" height="48" alt="Rest API" />
       <br>Rest API
     </td>
     <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=socketio" width="48" height="48" alt="socket.io" />
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=socketio" width="48" height="48" alt="socket.io" />
       <br>Socket.io
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="python" />
       <br>Python
     </td>
   </tr>
@@ -201,7 +200,7 @@ An AI-powered teaching companion for the Kaushal Bodh vocational education curri
       <br>MySQL
     </td>
     <td align="center" width="96">
-        <img src="https://d2lgmzy8vjj79z.cloudfront.net/mongodb.svg" width="65" height="65" alt="MongoDB" />
+        <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" />
       <br>MongoDB
     </td>
     <td align="center" width="96">
@@ -217,11 +216,11 @@ An AI-powered teaching companion for the Kaushal Bodh vocational education curri
       <br>TensorFlow
     </td>
     <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=expo" width="48" height="48" alt="expo" />
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=expo" width="48" height="48" alt="expo" />
       <br>Expo / RN
     </td>
     <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=zustand" width="48" height="48" alt="Zustand" />
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=zustand" width="48" height="48" alt="Zustand" />
       <br>Zustand
     </td>
   </tr>
