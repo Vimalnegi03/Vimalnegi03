@@ -255,23 +255,21 @@ An AI-powered teaching companion for the Kaushal Bodh vocational education curri
   </tr>
 </table>
 </div>
-
-<p>
-  <img align="left" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=vimalnegi03&layout=compact&theme=tokyonight" />
-</p>
-
-<p>
-  <img align="center" src="https://github-readme-stats-eight-theta.vercel.app/api?username=vimalnegi03&show_icons=true&theme=tokyonight" />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vimalnegi03&theme=tokyonight" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vimalnegi03&theme=tokyonight" height="165" />
 </p>
 
 <br clear="both"/>
 
-<p>
-  <img align="center" src="https://streak-stats.demolab.com/?user=vimalnegi03&theme=tokyonight" alt="vimalnegi03" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=vimalnegi03&theme=tokyonight" alt="vimalnegi03" />
 </p>
 
+<div align="center">
 <details>
   <summary>Profile Views 👁️</summary>
   <br/>
   <img src="https://komarev.com/ghpvc/?username=Vimalnegi03&label=PROFILE+VIEWS&style=for-the-badge&color=brightgreen" />
 </details>
+</div>
